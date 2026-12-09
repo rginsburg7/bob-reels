@@ -1,0 +1,6 @@
+# Kanso pitched stories
+2026-12-09 | screen time | Australia under-16 social media ban, one year: only 6% of underage users stayed off (UChicago study via Reuters); Meta removed 1.536M accounts | https://www.businessday.co.za/world/2026-12-09-australias-teen-social-media-ban-sees-6-compliance/
+2026-12-09 | AI | Stanford/CMU year-long study of Character.AI users: more AI companionship linked to lower well-being via less in-person time | https://arxiv.org/pdf/2609.07243
+2026-12-09 | loneliness | Modern Health survey: 51% of US full-time workers lonely at work; 61% don't expect a coworker to check on them within a day | https://www.financialcontent.com/article/bizwire-2026-12-8-loneliness-anxiety-attacks-crying-and-few-friendships-permeate-todays-workplace-new-modern-health-survey-finds
+2026-12-09 | phone-free | dumb.co sold 15,000 $20 dumbphones in year one, average buyer 24 (AFP) | https://www.malaymail.com/news/tech-gadgets/2026/12/04/like-a-pacifier-burnt-out-on-ai-some-gen-zs-ditch-smart-devices-for-rm40-dumbphones/245869
+2026-12-09 | screen time | Economist analysis: 48 of 50 youth mental health indicators improved since 2021 while social media use stayed flat (via Reason) | https://reason.com/2026/12/09/the-screen-time-theory-of-teen-mental-decline-is-falling-apart/
